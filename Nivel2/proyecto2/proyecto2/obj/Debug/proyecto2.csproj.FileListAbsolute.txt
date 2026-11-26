@@ -1,0 +1,7 @@
+C:\Users\diego.sanchez\Desktop\UDEMY\Nivel2\proyecto2\proyecto2\bin\Debug\proyecto2.exe.config
+C:\Users\diego.sanchez\Desktop\UDEMY\Nivel2\proyecto2\proyecto2\bin\Debug\proyecto2.exe
+C:\Users\diego.sanchez\Desktop\UDEMY\Nivel2\proyecto2\proyecto2\bin\Debug\proyecto2.pdb
+C:\Users\diego.sanchez\Desktop\UDEMY\Nivel2\proyecto2\proyecto2\obj\Debug\proyecto2.csproj.AssemblyReference.cache
+C:\Users\diego.sanchez\Desktop\UDEMY\Nivel2\proyecto2\proyecto2\obj\Debug\proyecto2.csproj.CoreCompileInputs.cache
+C:\Users\diego.sanchez\Desktop\UDEMY\Nivel2\proyecto2\proyecto2\obj\Debug\proyecto2.exe
+C:\Users\diego.sanchez\Desktop\UDEMY\Nivel2\proyecto2\proyecto2\obj\Debug\proyecto2.pdb

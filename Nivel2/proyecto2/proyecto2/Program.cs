@@ -49,6 +49,39 @@ namespace proyecto2
 
             Console.WriteLine(librosNiños + librosMatematicas);
 
+            int numero1 = 35;
+            int numero2 = 456;
+            int resultadoSuma = numero1 + numero2;
+            int resultadoResta = numero1 - numero2;
+            int resultadoProducto = numero1 * numero2;
+            float resultadoDivision =  (float) numero1 / (float) numero2; //Tambien se puede añadiendo un .0 a cualquiera de los dos valores
+            float resultadoResiduo = (float)numero1 % (float)numero2;
+
+            //suma
+            Console.WriteLine("La suma de dos valores es con el operador +: {0}", resultadoSuma);
+            Console.WriteLine("La resta de dos valores es con el operador -: {0}", resultadoResta);
+            Console.WriteLine("La multiplicacion de dos valores es con el operador *: {0}", resultadoProducto);
+            Console.WriteLine("La dvision de dos valores es con el operador /: {0}", resultadoDivision);
+            Console.WriteLine("Concatenar palabras {0}{1} +", salon, saludo);
+            Console.WriteLine("El residuo de dos valores es con el operador %: {0}", resultadoResiduo);
+
+            Console.Write("Cual es su nombre: ");
+            string recibirVariable= Console.ReadLine();
+
+            Console.WriteLine("Su nombre es {0}",recibirVariable);
+
+            string entrada;
+            int num1= 5, num2, resultado;
+
+            Console.Write("Dame un numero para sumarlo: ");
+            entrada= Console.ReadLine();
+
+            //Clase Convert del namespace System
+            num2 = Convert.ToInt32(entrada);
+            resultado = num1 + num2;
+
+            Console.Write("El resultado de la suma es: " + resultado);
+
 
         }
     }

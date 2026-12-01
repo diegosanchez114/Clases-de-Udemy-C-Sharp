@@ -75,12 +75,41 @@ namespace proyecto2
 
             Console.Write("Dame un numero para sumarlo: ");
             entrada= Console.ReadLine();
+           
 
-            //Clase Convert del namespace System
+            //Clase Convert del namespace System o con Parse 
             num2 = Convert.ToInt32(entrada);
+            num2 = Int32.Parse(entrada);
             resultado = num1 + num2;
 
             Console.Write("El resultado de la suma es: " + resultado);
+            Console.WriteLine();
+
+            //Todo dentro de una variable
+            int num3;
+
+            Console.Write("Dame un valor para validar: ");
+            num3 = Convert.ToInt32(Console.ReadLine()); //Cualquiera de los 2 metodeos sirve para convertir a int
+            //num3 = Int32.Parse(Console.ReadLine());
+
+            Console.WriteLine("Valor es: {0}", num3);
+
+            //Calcualr el Area y perimetro de un rectangulo
+            double baseRectangulo, alturaRectangulo;
+            double area, perimetro;
+
+            Console.Write("Digite la base del rectangulo: ");
+            baseRectangulo = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("Digite la altura del rectangulo: ");
+            alturaRectangulo= Convert.ToDouble(Console.ReadLine());
+
+            area = baseRectangulo * alturaRectangulo;
+            perimetro= (2 * baseRectangulo) + (2 * alturaRectangulo);
+
+            Console.WriteLine("El area del rectangulo es: {0} y el perimetro del rectangulo es: {1}", area, perimetro);
+
+
 
 
         }

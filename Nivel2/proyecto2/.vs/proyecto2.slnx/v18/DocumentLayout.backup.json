@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\diego.sanchez\\Desktop\\UDEMY\\Nivel2\\proyecto2\\",
+  "WorkspaceRootPath": "C:\\Users\\diego\\Desktop\\Udemy\\Clases-de-Udemy-C-Sharp\\Nivel2\\proyecto2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7F9F91E0-E132-44CE-91AD-4F1A27DCD1F3}|proyecto2\\proyecto2.csproj|c:\\users\\diego.sanchez\\desktop\\udemy\\nivel2\\proyecto2\\proyecto2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7F9F91E0-E132-44CE-91AD-4F1A27DCD1F3}|proyecto2\\proyecto2.csproj|c:\\users\\diego\\desktop\\udemy\\clases-de-udemy-c-sharp\\nivel2\\proyecto2\\proyecto2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F9F91E0-E132-44CE-91AD-4F1A27DCD1F3}|proyecto2\\proyecto2.csproj|solutionrelative:proyecto2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,11 +28,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\diego.sanchez\\Desktop\\UDEMY\\Nivel2\\proyecto2\\proyecto2\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\Desktop\\Udemy\\Clases-de-Udemy-C-Sharp\\Nivel2\\proyecto2\\proyecto2\\Program.cs",
               "RelativeDocumentMoniker": "proyecto2\\Program.cs",
-              "ToolTip": "C:\\Users\\diego.sanchez\\Desktop\\UDEMY\\Nivel2\\proyecto2\\proyecto2\\Program.cs*",
-              "RelativeToolTip": "proyecto2\\Program.cs*",
-              "ViewState": "AgIAADwAAAAAAAAAAAAgwFEAAABGAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\diego\\Desktop\\Udemy\\Clases-de-Udemy-C-Sharp\\Nivel2\\proyecto2\\proyecto2\\Program.cs",
+              "RelativeToolTip": "proyecto2\\Program.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T16:21:44.684Z",
               "EditorCaption": ""

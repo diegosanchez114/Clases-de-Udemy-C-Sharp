@@ -109,8 +109,35 @@ namespace proyecto2
 
             Console.WriteLine("El area del rectangulo es: {0} y el perimetro del rectangulo es: {1}", area, perimetro);
 
+            //Proyecto Seccion 2
+            Console.WriteLine();
+            Console.WriteLine("***Proyecto Seccion 2, calcular el perimetro de cualquier poligono***");
+
+            int ladosPoligono;
+            double longitud, sumaPerimetro;
+
+            Console.WriteLine("por favor digite de cuantos lados es su poligono: ");
+            ladosPoligono = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Por favor digite la longitud del lado del poligono: ");
+            longitud = Convert.ToDouble(Console.ReadLine());
+
+            sumaPerimetro = ladosPoligono * longitud;
+
+            Console.WriteLine("El resultado calculado del perimetro es: {0}", sumaPerimetro);
+
+            Console.WriteLine();
+            Console.WriteLine("***Convertir de grados celsius a Fahrenheit***");
+
+            double gradosCelsius, gradosFahrenheit;
+
+            Console.WriteLine("Por favor digite los grados celsius a convertir");
+            gradosCelsius= Convert.ToDouble(Console.ReadLine());
+
+            gradosFahrenheit = (gradosCelsius * 1.8) + 32;
 
 
+            Console.WriteLine("{0}° celsis a grados Fahrenheit es: {1}°", gradosCelsius, gradosFahrenheit);
 
         }
     }

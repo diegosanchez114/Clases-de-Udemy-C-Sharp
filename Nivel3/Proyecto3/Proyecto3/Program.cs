@@ -7,6 +7,9 @@
             bool x= false;
             double dividendo, divisor;
             double resultado;
+            byte edad;
+            decimal num1, num2, resultadoOperaciones= 0M;
+            byte opcion;
 
             //Condcion IF
             double numero;
@@ -27,15 +30,84 @@
             Console.Write("Digita el valor del dividendo: ");
             dividendo= Convert.ToDouble(Console.ReadLine());
 
-            Console.Write("Digita el valor del divisor:");
+            Console.Write("Digita el valor del divisor: ");
             divisor = Convert.ToDouble(Console.ReadLine());
 
             if (divisor != 0)
             {
                 resultado = dividendo / divisor;
 
-                Console.WriteLine("El resultado de la division es: {0}", resultado);
+                Console.WriteLine("{0}/{1}= {2}", dividendo, divisor, resultado);
             }
+
+            else
+            {
+                Console.WriteLine("No se puede dividir por 0");
+            }
+
+            //Condicion if con edades
+            Console.Write("Digite su edad para validar si es mayor o menor: ");
+            edad = Convert.ToByte(Console.ReadLine());
+
+            if (edad >= 18)
+            {
+                Console.WriteLine("Usted es mayor de edad en Colombia");
+            }
+
+            else
+            {
+                Console.WriteLine("Usted es menor de edad en Colombia");
+            }
+
+            //Crear un programa para que eliga una de las 4 operaciones
+            Console.WriteLine("1. Suma");
+            Console.WriteLine("2. Resta");
+            Console.WriteLine("3. Multiplicación");
+            Console.WriteLine("4. División");
+            Console.WriteLine("Escoge una opcion:");
+            opcion = Convert.ToByte(Console.ReadLine());
+
+            Console.Write("Dame el primer número: ");
+            num1= Convert.ToDecimal(Console.ReadLine());
+
+            Console.Write("Dame el segundo numero: ");
+            num2= Convert.ToDecimal(Console.ReadLine());
+
+            if(opcion == 1)
+            {
+                resultadoOperaciones = num1 + num2;
+                Console.WriteLine("{0} + {1} = {2}", num1, num2, resultadoOperaciones);
+            }
+
+            else if (opcion == 2)
+            {
+                resultadoOperaciones = num1 - num2;
+                Console.WriteLine("{0} - {1} = {2}", num1, num2, resultadoOperaciones);
+            }
+
+            else if (opcion == 3)
+            {
+                resultadoOperaciones = num1 * num2;
+                Console.WriteLine("{0} * {1} = {2}", num1, num2, resultadoOperaciones);
+            }
+
+            else if (opcion == 4)
+            {
+                if(num2 != 0)
+                {
+                    resultadoOperaciones = num1 / num2;
+                    Console.WriteLine("{0} / {1} = {2}", num1, num2, resultadoOperaciones);
+                }
+                else
+                {
+                    Console.WriteLine("No es posible dividir entre 0");
+                }
+            }
+
+            else
+            {
+                Console.WriteLine("Digito un numero que no existe en el menu");
+            }     
             
         }
     }

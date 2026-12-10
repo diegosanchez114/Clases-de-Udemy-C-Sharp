@@ -10,6 +10,8 @@
             byte edad;
             decimal num1, num2, resultadoOperaciones= 0M;
             byte opcion;
+            bool p= true;
+            bool bateria;
 
             //Condcion IF
             double numero;
@@ -64,7 +66,7 @@
             Console.WriteLine("2. Resta");
             Console.WriteLine("3. Multiplicación");
             Console.WriteLine("4. División");
-            Console.WriteLine("Escoge una opcion:");
+            Console.Write("Escoge una opcion:");
             opcion = Convert.ToByte(Console.ReadLine());
 
             Console.Write("Dame el primer número: ");
@@ -107,7 +109,24 @@
             else
             {
                 Console.WriteLine("Digito un numero que no existe en el menu");
-            }     
+            }
+
+            Console.WriteLine(!p);
+
+            
+
+            Console.Write("Hay bateria? (true/false): ");
+            bateria = Convert.ToBoolean(Console.ReadLine());
+
+            if(bateria== false)
+            {
+                Console.WriteLine("Conecta el celular");
+            }
+
+            else
+            {
+                Console.WriteLine("Valida cuanto le queda de carga");
+            }
             
         }
     }
